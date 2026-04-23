@@ -1,7 +1,9 @@
 echo off
 
-echo starting commit and deploy process...
+cd..
+cd..
 
+echo starting commit and deploy process...
 
 git fetch origin main
 
@@ -48,7 +50,6 @@ if %ERRORLEVEL% NEQ 0 (
 set /p commitName="Enter commit message:"
 
 git commit -m "%commitName%"
-
 
 if %ERRORLEVEL% NEQ 0 (
     echo There was an error, please check the error and remember:
